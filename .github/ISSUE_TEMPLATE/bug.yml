@@ -61,6 +61,5 @@ body:
     attributes:
       label: Additional evidence
       description: Sanitized log excerpts, screenshots or other supporting material.
-      render: text
     validations:
       required: false

@@ -2,7 +2,7 @@
 
 General-purpose development standards: a versioning policy, issue tracking conventions and reusable project initialization templates. They are a baseline for software projects, independent of any particular project, platform, operating system or tool.
 
-**Current standards version: 0.1.0** (see [`VERSION`](VERSION) and [`CHANGELOG.md`](CHANGELOG.md)).
+**Current standards version: 0.1.1** (see [`VERSION`](VERSION) and [`CHANGELOG.md`](CHANGELOG.md)).
 
 ## Contents
 

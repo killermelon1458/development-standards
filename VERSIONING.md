@@ -1,6 +1,6 @@
 # Versioning
 
-Standards version: 0.1.0
+Standards version: 0.1.1
 
 This document defines how projects that adopt these standards version their software, and how this standards repository versions itself.
 
@@ -42,13 +42,25 @@ Each project has exactly one authoritative, tracked product version (for example
 ### When to increment
 
 - Every distinct change to deployable software gets an appropriate version increment before it is deployed or released as a new version. Deployable software includes code, installer behavior, installed assets, hooks, services, migrations, default configuration and runtime requirements, as applicable.
-- Two different released or installed payloads must never carry the same version.
+- Two different released or installed payloads for the same target or variant must never carry the same version. See [Multiple artifacts in one release](#multiple-artifacts-in-one-release).
 - Changes limited to non-deployed material, such as repository documentation or tests, do not by themselves require a product version increment.
 - Use distinct prerelease identifiers for distinct builds installed for qualification or testing, where that is relevant.
 
 ### Version is not an install counter
 
 Reinstalling or rolling back to an identical artifact reports that artifact's actual version. Do not increment the version because an artifact was installed again.
+
+### Multiple artifacts in one release
+
+One version may identify a single coherent release that contains several intentionally defined build variants, for example builds for different platforms, architectures or package formats. Each artifact in the release must have an unambiguous identity and traceable provenance: at least its target or variant, the source revision it was built from, and an integrity identifier such as a SHA-256 digest or an equivalent. A checksum file or release notes listing these is enough. No particular manifest format, packaging tool or reproducible build is required.
+
+These variants are not "different payloads under the same version". The following are:
+
+- changing the software delivered under an identity that has already been released or distributed (the same version and target or variant);
+- silently replacing a published artifact with a different one;
+- moving a tag to different source.
+
+To deliver modified software for a target or variant, release a new version, or a new prerelease for qualification builds. Build metadata (`+...`) alone does not make a new version.
 
 ## 3. Reporting the version
 

@@ -1,6 +1,6 @@
 # Issue tracking
 
-Standards version: 0.1.0
+Standards version: 0.1.1
 
 A lightweight convention for reporting, labeling and resolving issues in GitHub.
 
