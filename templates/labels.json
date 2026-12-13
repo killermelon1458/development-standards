@@ -1,0 +1,30 @@
+{
+  "standards_version": "0.1.0",
+  "labels": [
+    {
+      "name": "bug",
+      "color": "d73a4a",
+      "description": "Something isn't working"
+    },
+    {
+      "name": "enhancement",
+      "color": "a2eeef",
+      "description": "New feature or request"
+    },
+    {
+      "name": "documentation",
+      "color": "0075ca",
+      "description": "Improvements or additions to documentation"
+    },
+    {
+      "name": "investigation",
+      "color": "fbca04",
+      "description": "Needs diagnosis or root-cause analysis"
+    },
+    {
+      "name": "regression",
+      "color": "b60205",
+      "description": "Previously working behavior is broken"
+    }
+  ]
+}
